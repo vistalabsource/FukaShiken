@@ -1,6 +1,6 @@
 import time
 import os
-import platform
+import cpuinfo
 import math
 
 
@@ -23,11 +23,11 @@ def multi_cpu():
 def show_cpu_info():
     print("負荷試験 version 1.0.0\n")
 
-    cpu_info = platform.processor()
+    cpu_info = cpuinfo.get_cpu_info()
     
     print("==========")
-    print(f"CPU       : {cpu_info}")
-    print(f"スレッド数: {os.cpu_count()}")
+    print(f"CPU       : {cpu_info['brand_raw']}")
+    print(f"スレッド数: {cpu_info['count']}")
     print("==========\n")
 
     input("Enterで開始...\n")

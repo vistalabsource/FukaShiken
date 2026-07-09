@@ -5,6 +5,7 @@ __pycache__/
 FukaShiken.build/
 FukaShiken.dist/
 FukaShiken.onefile-build/
+FukaShiken.exe
 
 # AI
 .agents/

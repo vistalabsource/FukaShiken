@@ -1,0 +1,10 @@
+.vscode/
+__pycache__/
+
+# ビルド関連
+FukaShiken.build/
+FukaShiken.dist/
+FukaShiken.onefile-build/
+
+# AI
+.agents/

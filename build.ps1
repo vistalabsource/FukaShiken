@@ -1,1 +1,1 @@
-nuitka.cmd --standalone --onefile .\FukaShiken.exe
+nuitka.cmd --standalone --onefile .\FukaShiken.py
